@@ -1,28 +1,30 @@
 <p align="center"><img src="docs/icon.png" alt="" width="96" height="96" /></p>
 
-<h1 align="center">STICRIX · Stickers con sonido</h1>
+<h1 align="center">STICRIX · Descargas</h1>
 
-<p align="center">Extensión para <strong>Chrome, Brave y Edge</strong> que crea stickers animados con sonido y los envía al chat abierto de <strong>WhatsApp Web</strong>.</p>
+<p align="center">Crea <strong>stickers animados con sonido</strong> para WhatsApp: extensión para el navegador, app para Android y app para iOS.</p>
 
-<p align="center"><a href="https://github.com/crixb-be/sticrix-extension/releases/latest"><strong>⬇ Descargar la última versión</strong></a></p>
+<p align="center"><a href="https://github.com/crixb-be/sticrix-releases/releases/latest"><strong>⬇ Ir a la última versión</strong></a> · <a href="https://sticrix.crixb.com">Versión web</a></p>
 
 ---
 
-## Qué hace
+| Plataforma | Archivo | Descarga directa |
+|---|---|---|
+| Chrome / Brave / Edge | `sticrix-extension-v0.1.0.zip` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.0.0/sticrix-extension-v0.1.0.zip) |
+| Android | `sticrix-android-v1.0.0.apk` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.0.0/sticrix-android-v1.0.0.apk) |
+| iOS (sideloading) | `sticrix-ios-v1.0.0.ipa` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.0.0/sticrix-ios-v1.0.0.ipa) |
 
-- Crea stickers desde un **video**, una **imagen + audio** o un **video/GIF + audio**, con recorte del tramo, encuadre y texto.
-- **Desde enlace**: importa el video o el audio de un enlace de TikTok, Instagram o YouTube.
-- Calcula el peso de cada opción para que el sticker quepa en los límites de WhatsApp.
-- Guarda tus stickers en una **biblioteca** por packs, con copias de seguridad `.wastickers`.
-- Envía el sticker con sonido al chat que tengas abierto en WhatsApp Web.
+Los enlaces directos son de la versión **v1.0.0**. Para la más reciente, entra en [Releases → Latest](https://github.com/crixb-be/sticrix-releases/releases/latest) y descarga el archivo de tu plataforma en *Assets*.
 
-Los stickers se procesan **en tu navegador**: tus archivos no se suben a ningún servidor de STICRIX. Solo la importación desde enlaces usa la API de STICRIX para descargar el video o el audio.
+¿Sin instalar nada? Usa la versión web en **[sticrix.crixb.com](https://sticrix.crixb.com)**.
 
-## Instalación en Chrome / Brave / Edge
+## Extensión para Chrome / Brave / Edge
 
-1. **Descarga** `sticrix-extension-v0.1.0.zip` desde [Releases](https://github.com/crixb-be/sticrix-extension/releases/latest), en la sección *Assets* ([descarga directa](https://github.com/crixb-be/sticrix-extension/releases/download/v0.1.0/sticrix-extension-v0.1.0.zip)).
-2. **Descomprime** el ZIP en una carpeta que vayas a conservar, por ejemplo `Documentos/STICRIX-extension`. El archivo `manifest.json` debe quedar directamente dentro de esa carpeta. No la borres ni la muevas después: el navegador carga la extensión desde ahí.
-3. **Abre la página de extensiones** de tu navegador:
+Crea stickers y envíalos con sonido al chat abierto de **WhatsApp Web**.
+
+1. **Descarga** `sticrix-extension-v0.1.0.zip`.
+2. **Descomprímelo** en una carpeta que vayas a conservar, por ejemplo `Documentos/STICRIX-extension`. El archivo `manifest.json` debe quedar directamente dentro. No la borres ni la muevas después: el navegador carga la extensión desde ahí.
+3. **Abre la página de extensiones**:
 
    | Navegador | Dirección | Botón para cargarla |
    |---|---|---|
@@ -30,25 +32,52 @@ Los stickers se procesan **en tu navegador**: tus archivos no se suben a ningún
    | Brave | `brave://extensions` | **Cargar descomprimida** |
    | Edge | `edge://extensions` | **Cargar desempaquetada** |
 
-4. **Activa el Modo desarrollador**: el interruptor está arriba a la derecha en Chrome y Brave, y en el panel izquierdo en Edge.
-5. Pulsa **Cargar descomprimida** (o **Cargar desempaquetada** en Edge) y selecciona la carpeta del paso 2.
-6. Fija el icono de STICRIX en la barra (menú de extensiones 🧩 → 📌), abre [WhatsApp Web](https://web.whatsapp.com) (recarga la pestaña si ya estaba abierta) y pulsa el icono para abrir el panel lateral.
+4. **Activa el Modo desarrollador** (arriba a la derecha en Chrome y Brave; en el panel izquierdo en Edge).
+5. Pulsa **Cargar descomprimida** (o **Cargar desempaquetada**) y elige la carpeta del paso 2.
+6. Fija el icono de STICRIX (🧩 → 📌), abre [WhatsApp Web](https://web.whatsapp.com), recarga la pestaña y pulsa el icono para abrir el panel lateral.
 
-### Actualizar a una versión nueva
+**Actualizar:** reemplaza el contenido de la misma carpeta con el ZIP nuevo, pulsa ↻ en la tarjeta de STICRIX y recarga WhatsApp Web. Tu biblioteca se conserva.
 
-Descarga el ZIP nuevo, reemplaza el contenido de la misma carpeta, pulsa ↻ en la tarjeta de STICRIX de la página de extensiones y recarga WhatsApp Web. Tu biblioteca se conserva.
+**Permisos:** `web.whatsapp.com` (enviar al chat abierto) y `api.sticrix.crixb.com` (solo para importar desde enlaces de TikTok, Instagram o YouTube).
 
-## Permisos
+## Android (APK)
 
-| Permiso | Para qué |
-|---|---|
-| `web.whatsapp.com` | Enviar el sticker al chat abierto. |
-| `api.sticrix.crixb.com` | Solo para importar desde enlaces de TikTok, Instagram o YouTube. |
-| Almacenamiento | Guardar tu biblioteca y tus preferencias en el navegador. |
+Para teléfonos Android de 64 bits (ARM, la gran mayoría de los actuales).
+
+1. **Descarga** `sticrix-android-v1.0.0.apk` desde el teléfono (o pásalo desde tu PC).
+2. Ábrelo. Si Android lo pide, permite **Instalar apps desconocidas** para el navegador o el gestor de archivos que estés usando (*Ajustes → Aplicaciones → Acceso especial → Instalar apps desconocidas*).
+3. Pulsa **Instalar**. Si Google Play Protect muestra un aviso por ser una app que no viene de Play Store, elige **Más detalles → Instalar de todos modos**.
+
+**Actualizar:** instala el APK nuevo encima; tus packs se conservan.
+
+## iOS (IPA para sideloading)
+
+El `.ipa` **no está firmado**: iOS solo instala apps firmadas, así que tienes que firmarlo tú con una de estas herramientas. Con una cuenta de Apple gratuita, la app caduca a los **7 días** y hay que volver a firmarla (AltStore lo hace solo si dejas AltServer abierto en tu PC).
+
+### Opción A · Sideloadly (Windows o macOS)
+
+1. Instala [Sideloadly](https://sideloadly.io) en tu ordenador (en Windows, también iTunes e iCloud descargados de la web de Apple).
+2. Conecta el iPhone por cable y confía en el ordenador.
+3. Arrastra `sticrix-ios-v1.0.0.ipa` a Sideloadly, escribe tu Apple ID y pulsa **Start**.
+
+### Opción B · AltStore (Windows o macOS)
+
+1. Instala [AltServer](https://altstore.io) en tu ordenador y, desde él, instala **AltStore** en el iPhone.
+2. Pasa `sticrix-ios-v1.0.0.ipa` al iPhone (AirDrop, Archivos o iCloud Drive).
+3. En AltStore, ve a **My Apps → +** y elige el `.ipa`.
+
+### Opción C · ESign (directamente en el iPhone)
+
+ESign firma la app en el propio teléfono con un certificado que debes conseguir tú. Importa el `.ipa`, fírmalo con tu certificado e instálalo. Usa solo certificados de confianza: quien controla el certificado puede revocar la app.
+
+### Después de instalar
+
+- En **Ajustes → General → VPN y gestión de dispositivos**, confía en tu Apple ID o certificado.
+- En iOS 16 o posterior, activa **Ajustes → Privacidad y seguridad → Modo de desarrollador** y reinicia el iPhone cuando lo pida.
 
 ## Aviso
 
-STICRIX es una extensión **no oficial** y no está afiliada a WhatsApp ni a Meta. Usa funciones internas de WhatsApp Web que pueden cambiar o dejar de funcionar con cualquier actualización. Al no venir de la Chrome Web Store, el navegador puede recordarte al iniciar que tienes extensiones en modo desarrollador; es normal.
+STICRIX es un proyecto **no oficial** y no está afiliado a WhatsApp ni a Meta. El envío de stickers con sonido usa funciones no oficiales de WhatsApp que pueden cambiar o dejar de funcionar con cualquier actualización.
 
 ## Apoyar
 
