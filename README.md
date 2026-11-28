@@ -48,7 +48,17 @@ Para teléfonos Android de 64 bits (ARM, la gran mayoría de los actuales).
 2. Ábrelo. Si Android lo pide, permite **Instalar apps desconocidas** para el navegador o el gestor de archivos que estés usando (*Ajustes → Aplicaciones → Acceso especial → Instalar apps desconocidas*).
 3. Pulsa **Instalar**. Si Google Play Protect muestra un aviso por ser una app que no viene de Play Store, elige **Más detalles → Instalar de todos modos**.
 
-**Actualizar:** instala el APK nuevo encima; tus packs se conservan.
+> ⚠️ **¿Instalaste STICRIX para Android antes de la v1.0.0 del 28 de noviembre de 2026?** Esa versión estaba firmada con otra clave, así que Android no deja instalar la v1.0.0 encima (verás «La app no está instalada» o «Conflicto con un paquete existente»). **Desinstala primero la versión anterior** y después instala `sticrix-android-v1.0.0.apk`. Al desinstalar se borran los packs del teléfono: si quieres conservarlos, ábrelos antes en la app y usa **Exportar .wastickers** para guardar una copia.
+
+**Actualizar:** desde la v1.0.0, instala el APK nuevo encima; tus packs se conservan.
+
+**Firma del APK:** está firmado con la clave de STICRIX. Huella SHA-256 del certificado (`CN=STICRIX, OU=crixb-be, C=PE`):
+
+```
+F9:E7:37:CC:37:6C:5C:97:22:39:F9:61:AB:5C:76:04:3B:20:CC:05:74:11:EC:72:6F:81:01:8D:6F:63:2F:53
+```
+
+Puedes comprobarla con `apksigner verify --print-certs sticrix-android-v1.0.0.apk` (Android SDK). Si la huella no coincide, no instales el archivo.
 
 ## iOS (IPA para sideloading)
 
