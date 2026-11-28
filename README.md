@@ -10,7 +10,7 @@
 
 | Plataforma | Archivo | Descarga directa |
 |---|---|---|
-| Chrome / Brave / Edge | `sticrix-extension-v0.1.0.zip` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.0.0/sticrix-extension-v0.1.0.zip) |
+| Chrome / Brave / Edge | `sticrix-extension-v1.0.0.zip` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.0.0/sticrix-extension-v1.0.0.zip) |
 | Android | `sticrix-android-v1.0.0.apk` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.0.0/sticrix-android-v1.0.0.apk) |
 | iOS (sideloading) | `sticrix-ios-v1.0.0.ipa` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.0.0/sticrix-ios-v1.0.0.ipa) |
 
@@ -22,7 +22,7 @@ Los enlaces directos son de la versión **v1.0.0**. Para la más reciente, entra
 
 Crea stickers y envíalos con sonido al chat abierto de **WhatsApp Web**.
 
-1. **Descarga** `sticrix-extension-v0.1.0.zip`.
+1. **Descarga** `sticrix-extension-v1.0.0.zip`.
 2. **Descomprímelo** en una carpeta que vayas a conservar, por ejemplo `Documentos/STICRIX-extension`. El archivo `manifest.json` debe quedar directamente dentro. No la borres ni la muevas después: el navegador carga la extensión desde ahí.
 3. **Abre la página de extensiones**:
 
