@@ -11,10 +11,10 @@
 | Plataforma | Archivo | Descarga directa |
 |---|---|---|
 | Chrome / Brave / Edge | `sticrix-extension-v1.1.0.zip` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.1.0/sticrix-extension-v1.1.0.zip) |
-| Android | `sticrix-android-v1.1.0.apk` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.1.0/sticrix-android-v1.1.0.apk) |
-| iOS (sideloading) | `sticrix-ios-v1.1.0.ipa` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.1.0/sticrix-ios-v1.1.0.ipa) |
+| Android | `sticrix-android-v1.2.0.apk` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.2.0/sticrix-android-v1.2.0.apk) |
+| iOS (sideloading) | `sticrix-ios-v1.2.0.ipa` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.2.0/sticrix-ios-v1.2.0.ipa) |
 
-Los enlaces directos son de la versión **v1.1.0**. Para la más reciente, entra en [Releases → Latest](https://github.com/crixb-be/sticrix-releases/releases/latest) y descarga el archivo de tu plataforma en *Assets*.
+Los enlaces directos son de la versión **v1.2.0** (la extensión sigue en la v1.1.0). Para la más reciente, entra en [Releases → Latest](https://github.com/crixb-be/sticrix-releases/releases/latest) y descarga el archivo de tu plataforma en *Assets*.
 
 ¿Sin instalar nada? Usa la versión web en **[sticrix.crixb.com](https://sticrix.crixb.com)**.
 
@@ -44,11 +44,11 @@ Crea stickers y envíalos con sonido al chat abierto de **WhatsApp Web**.
 
 Para teléfonos Android de 64 bits (ARM, la gran mayoría de los actuales).
 
-1. **Descarga** `sticrix-android-v1.1.0.apk` desde el teléfono (o pásalo desde tu PC).
+1. **Descarga** `sticrix-android-v1.2.0.apk` desde el teléfono (o pásalo desde tu PC).
 2. Ábrelo. Si Android lo pide, permite **Instalar apps desconocidas** para el navegador o el gestor de archivos que estés usando (*Ajustes → Aplicaciones → Acceso especial → Instalar apps desconocidas*).
 3. Pulsa **Instalar**. Si Google Play Protect muestra un aviso por ser una app que no viene de Play Store, elige **Más detalles → Instalar de todos modos**.
 
-> ⚠️ **¿Instalaste STICRIX para Android antes de la v1.0.0 del 28 de noviembre de 2026?** Esa versión estaba firmada con otra clave, así que Android no deja instalar la v1.0.0 ni las posteriores encima (verás «La app no está instalada» o «Conflicto con un paquete existente»). **Desinstala primero la versión anterior** y después instala `sticrix-android-v1.1.0.apk`. Al desinstalar se borran los packs del teléfono: si quieres conservarlos, ábrelos antes en la app y usa **Exportar .wastickers** para guardar una copia.
+> ⚠️ **¿Instalaste STICRIX para Android antes de la v1.0.0 del 28 de noviembre de 2026?** Esa versión estaba firmada con otra clave, así que Android no deja instalar la v1.0.0 ni las posteriores encima (verás «La app no está instalada» o «Conflicto con un paquete existente»). **Desinstala primero la versión anterior** y después instala `sticrix-android-v1.2.0.apk`. Al desinstalar se borran los packs del teléfono: si quieres conservarlos, ábrelos antes en la app y usa **Exportar .wastickers** para guardar una copia.
 
 **Actualizar:** desde la v1.0.0, instala el APK nuevo encima; tus packs se conservan.
 
@@ -58,7 +58,7 @@ Para teléfonos Android de 64 bits (ARM, la gran mayoría de los actuales).
 F9:E7:37:CC:37:6C:5C:97:22:39:F9:61:AB:5C:76:04:3B:20:CC:05:74:11:EC:72:6F:81:01:8D:6F:63:2F:53
 ```
 
-Puedes comprobarla con `apksigner verify --print-certs sticrix-android-v1.1.0.apk` (Android SDK). Si la huella no coincide, no instales el archivo.
+Puedes comprobarla con `apksigner verify --print-certs sticrix-android-v1.2.0.apk` (Android SDK). Si la huella no coincide, no instales el archivo.
 
 ## iOS (IPA para sideloading)
 
@@ -68,12 +68,12 @@ El `.ipa` **no está firmado**: iOS solo instala apps firmadas, así que tienes 
 
 1. Instala [Sideloadly](https://sideloadly.io) en tu ordenador (en Windows, también iTunes e iCloud descargados de la web de Apple).
 2. Conecta el iPhone por cable y confía en el ordenador.
-3. Arrastra `sticrix-ios-v1.1.0.ipa` a Sideloadly, escribe tu Apple ID y pulsa **Start**.
+3. Arrastra `sticrix-ios-v1.2.0.ipa` a Sideloadly, escribe tu Apple ID y pulsa **Start**.
 
 ### Opción B · AltStore (Windows o macOS)
 
 1. Instala [AltServer](https://altstore.io) en tu ordenador y, desde él, instala **AltStore** en el iPhone.
-2. Pasa `sticrix-ios-v1.1.0.ipa` al iPhone (AirDrop, Archivos o iCloud Drive).
+2. Pasa `sticrix-ios-v1.2.0.ipa` al iPhone (AirDrop, Archivos o iCloud Drive).
 3. En AltStore, ve a **My Apps → +** y elige el `.ipa`.
 
 ### Opción C · ESign (directamente en el iPhone)
