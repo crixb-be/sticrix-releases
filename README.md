@@ -8,13 +8,19 @@
 
 ---
 
-| Plataforma | Archivo | Descarga directa |
+| Plataforma | Descarga directa (siempre la última versión) | Archivo de la v1.2.3 |
 |---|---|---|
-| Chrome / Brave / Edge | `sticrix-extension-v1.2.3.zip` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.2.3/sticrix-extension-v1.2.3.zip) |
-| Android | `sticrix-android-v1.2.3.apk` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.2.3/sticrix-android-v1.2.3.apk) |
-| iOS (sideloading) | `sticrix-ios-v1.2.3.ipa` | [Descargar](https://github.com/crixb-be/sticrix-releases/releases/download/v1.2.3/sticrix-ios-v1.2.3.ipa) |
+| Chrome / Brave / Edge | [`sticrix-extension.zip`](https://github.com/crixb-be/sticrix-releases/releases/latest/download/sticrix-extension.zip) | [`sticrix-extension-v1.2.3.zip`](https://github.com/crixb-be/sticrix-releases/releases/download/v1.2.3/sticrix-extension-v1.2.3.zip) |
+| Android | [`sticrix-android.apk`](https://github.com/crixb-be/sticrix-releases/releases/latest/download/sticrix-android.apk) | [`sticrix-android-v1.2.3.apk`](https://github.com/crixb-be/sticrix-releases/releases/download/v1.2.3/sticrix-android-v1.2.3.apk) |
+| iOS (sideloading) | [`sticrix-ios.ipa`](https://github.com/crixb-be/sticrix-releases/releases/latest/download/sticrix-ios.ipa) | [`sticrix-ios-v1.2.3.ipa`](https://github.com/crixb-be/sticrix-releases/releases/download/v1.2.3/sticrix-ios-v1.2.3.ipa) |
 
-Los enlaces directos son de la versión **v1.2.3**. Para la más reciente, entra en [Releases → Latest](https://github.com/crixb-be/sticrix-releases/releases/latest) y descarga el archivo de tu plataforma en *Assets*.
+Los enlaces de la columna central son **permanentes**: siempre descargan la última versión publicada, así que puedes guardarlos o compartirlos sin que caduquen. Es el mismo archivo que el de la versión actual, solo que con nombre fijo.
+
+- Extensión: `https://github.com/crixb-be/sticrix-releases/releases/latest/download/sticrix-extension.zip`
+- Android: `https://github.com/crixb-be/sticrix-releases/releases/latest/download/sticrix-android.apk`
+- iOS: `https://github.com/crixb-be/sticrix-releases/releases/latest/download/sticrix-ios.ipa`
+
+Las versiones anteriores siguen en [Releases](https://github.com/crixb-be/sticrix-releases/releases).
 
 ¿Sin instalar nada? Usa la versión web en **[sticrix.crixb.com](https://sticrix.crixb.com)**.
 
