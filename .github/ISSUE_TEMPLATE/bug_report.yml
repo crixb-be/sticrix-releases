@@ -1,4 +1,3 @@
-# Copia este archivo a .github/ISSUE_TEMPLATE/ en crixb-be/sticrix-releases.
 name: Informar un error
 description: Cuéntanos qué ocurrió al usar STICRIX.
 labels: [bug]
